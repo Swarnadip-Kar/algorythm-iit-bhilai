@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aashi Jain | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="navbar">
+        <h2>AASHI.B26CS003</h2>
+        <div class="links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#interests">Interests</a>
+            <a href="#campus">Campus</a>
+            <a href="#profiles">Profiles</a>
+        </div>
+    </div>
+    <div class="home" id="home">
+        <div class="intro">
+            <p>HELLO EVERYONE!</p>
+            <h1>I am Aashi Jain.</h1>
+            <p>
+                A first-year Computer Science and Engineering
+                student at IIT Bhilai.
+            </p>
+            <p>
+                Interested in technology, problem solving,
+                creativity and discovering new things.
+            </p>
+            <a href="#about">Get to know me</a>
+        </div>
+        <div class="photo">
+            <img src="C:\Users\mrsma\OneDrive\Desktop\Screenshot 2026-12-26 204850.png" alt="My photo">
+        </div>
+    </div>
+    <div class="section" id="about">
+        <h1>About Me</h1>
+        <p>
+            I enjoy understanding how things work and learning through experiments.
+        </p>
+        <p>
+            Currently, I am exploring programming, web development,
+            data structures and algorithms, and artificial intelligence.
+        </p>
+        <p>
+            I am still figuring things out, trying new things
+            and improving a little every day.
+        </p>
+    </div>
+    <div class="section" id="interests">
+        <h1>Things I am interested in</h1>
+        <div class="interestcont">
+            <div class="interest">
+                <h2>AI / ML</h2>
+                <p>Exploring intelligent systems and machine learning.</p>
+            </div>
+            <div class="interest">
+                <h2>Web Development</h2>
+                <p>Learning to build websites and interactive experiences.</p>
+            </div>
+            <div class="interest">
+                <h2>DSA and C++</h2>
+                <p>Improving my programming and problem solving skills.</p>
+            </div>
+            <div class="interest">
+                <h2>Competitive Programming</h2>
+                <p>Practising algorithms and logical thinking, currently a NEWBIE</p>
+            </div>
+        </div>
+    </div>
+    <div class="section" id="campus">
+        <h1>Campus Involvement</h1>
+        <div class="campuscont">
+            <div class="campusitem">
+                <h2>OLMP</h2>
+                <p>Web Development Domain</p>
+            </div>
+            <div class="campusitem">
+                <h2>DSAI Club</h2>
+                <p>Club Member</p>
+            </div>
+            <div class="campusitem">
+                <h2>E-Cell</h2>
+                <p>Content Team Member</p>
+            </div>
+            <div class="campusitem">
+                <h2>OpenLinks Foundation</h2>
+                <p>Polestar Mentor — NSS</p>
+            </div>
+            <div class="campusitem">
+                <h2>DOT - Sanchar Mitra</h2>
+                <p>Student Volunteer</p>
+            </div>
+        </div>
+    </div>
+    <div class="section" id="profiles">
+        <h1>Find Me Online</h1>
+        <div class="profilecont">
+            <div class="profile">
+                <h2>GitHub</h2>
+                <p>My coding projects and experiments.</p>
+                <a href="https://github.com/Aashi-Jain-cyber">Visit Profile</a>
+            </div>
+            <div class="profile">
+                <h2>LinkedIn</h2>
+                <p>My academic and professional journey.</p>
+                <a href="https://www.linkedin.com/in/aashi-j-427995421">Connect</a>
+            </div>
+            <div class="profile">
+                <h2>Codeforces</h2>
+                <p>My competitive programming practice.</p>
+                <a href="https://codeforces.com/profile/write.to.aashi.jain">View Profile</a>
+            </div>
+        </div>
+    </div>
+    <div class="section">
+        <h1>Academics Tracking</h1>
+        <div class="academiccont">
+            <div class="academic">
+                <h2>9.28</h2>
+                <p>CGPA</p>
+            </div>
+            <div class="academic">
+                <h2>99</h2>
+                <p>JEE Main Percentile</p>
+            </div>
+            <div class="academic">
+                <h2>99.9</h2>
+                <p>MHT-CET Percentile</p>
+            </div>
+        </div>
+    </div>
+    <div class="section">
+        <h1>Beyond Technology</h1>
+        <p>
+            Reading, creative writing, learning German
+            and exploring things outside my usual interests.
+        </p>
+    </div>
+    <div class="upvote">
+        <p>Leave an upvote if you liked my portfolio!</p>
+        <h2 id="like">1</h2>
+        <button id="btn">UPVOTE +</button>
+    </div>
+    <div class="footer">
+        <p>© 2026 Aashi Jain</p>
+    </div>
+    <script>
+        let count = 1;
+        let like = document.getElementById("like");
+        let button = document.getElementById("btn");
+        button.addEventListener("click", function() {
+            count++;
+            like.textContent = count;
+        });
+    </script>
+
+</body>
+
+</html>
